@@ -2,6 +2,8 @@
 
 > Province guides, collecting-rule summaries, location guides and an interactive map for rockhounding (recreational rock, mineral and fossil collecting) in Canada. Every guide labels access as Crown land (verify status), claim-sensitive, permission required, fee site or look-only, links official sources, and shows a review date. Map pins mark the nearest community or park, never a collecting spot, and never permission to collect.
 
+French edition (Quebec-first, 56 pages): https://ca.rockhoundmaps.com/fr/ — French llms.txt at https://ca.rockhoundmaps.com/fr/llms.txt.
+
 Last reviewed: 2026-12-19. Access and rules change. Always confirm with the land manager, operator or official title system. Canadian spelling; distances in kilometres.
 
 ## Key pages
@@ -11,8 +13,9 @@ Last reviewed: 2026-12-19. Access and rules change. Always confirm with the land
 - [Location guides](https://ca.rockhoundmaps.com/locations/): documented areas with honest access labels.
 - [Near-city day trips](https://ca.rockhoundmaps.com/near/): honest options from Canadian cities.
 - [Identify finds](https://ca.rockhoundmaps.com/identify/): colour, hardness, streak, fossil vs rock, gold vs pyrite, agate ID.
-- [Rocks by colour](https://ca.rockhoundmaps.com/colours/) · [Find a material](https://ca.rockhoundmaps.com/find/) · [Mineral profiles](https://ca.rockhoundmaps.com/rocks/)
-- [Beginners](https://ca.rockhoundmaps.com/beginners/) · [Safety](https://ca.rockhoundmaps.com/safety/) · [Fee digs](https://ca.rockhoundmaps.com/fee-digs/)
+- [Rocks by colour](https://ca.rockhoundmaps.com/colours/) · [Find a material](https://ca.rockhoundmaps.com/find/): 25 material guides (amethyst, agate, jade, sodalite, labradorite, opal, gold, fossils, zeolites, fluorite, apatite, beryl, ammolite, calcite, copper, diamond, geodes, gypsum, jasper, petrified wood, quartz crystals, rhodonite, silver, tourmaline, garnet) plus 130 material-by-province cells with access verdicts. · [Mineral profiles](https://ca.rockhoundmaps.com/rocks/)
+- [Beginners](https://ca.rockhoundmaps.com/beginners/) · [Safety](https://ca.rockhoundmaps.com/safety/) · [Tools](https://ca.rockhoundmaps.com/tools/) · [Techniques](https://ca.rockhoundmaps.com/techniques/) · [Fee digs](https://ca.rockhoundmaps.com/fee-digs/)
+- [Gold panning by province](https://ca.rockhoundmaps.com/gold-panning/) · [Fossil guides](https://ca.rockhoundmaps.com/fossils/)
 - [Clubs](https://ca.rockhoundmaps.com/clubs/) · [Shows](https://ca.rockhoundmaps.com/shows/) · [Museums](https://ca.rockhoundmaps.com/museums/)
 - [Research methodology](https://ca.rockhoundmaps.com/research-methodology/) · [Editorial policy](https://ca.rockhoundmaps.com/editorial-policy/) · [Photo credits](https://ca.rockhoundmaps.com/photo-credits/)
 - [Sitemap](https://ca.rockhoundmaps.com/sitemap/)
@@ -33,35 +36,63 @@ Last reviewed: 2026-12-19. Access and rules change. Always confirm with the land
 - [Rockhounding in Nunavut](https://ca.rockhoundmaps.com/provinces/nunavut/): Inuit Nunangat geology to learn with communities, not collect from Rules: https://ca.rockhoundmaps.com/rules/nunavut/
 
 ## Location guides
+- [Anticosti Island Fossil Coast, Québec](https://ca.rockhoundmaps.com/locations/anticosti-quebec/): Fossil Brachiopods, Fossil Corals, Graptolites, Trilobites, Limestone; access: look; nearest community Port-Menier.
 - [Bancroft Area, Ontario](https://ca.rockhoundmaps.com/locations/bancroft-ontario/): Sodalite, Apatite, Beryl, Garnet, Titanite; access: claim; nearest community Bancroft.
+- [Barkerville–Cariboo Gold Country, British Columbia](https://ca.rockhoundmaps.com/locations/barkerville-cariboo-british-columbia/): Placer Gold, Quartz; access: claim; nearest community Barkerville.
+- [Basin Head–Eastern Kings Shore, Prince Edward Island](https://ca.rockhoundmaps.com/locations/basin-head-eastern-kings-prince-edward-island/): Singing Sand (Silica), Red Sandstone, Glacial Erratics; access: look; nearest community Souris.
+- [Big Muddy–Castle Butte, Saskatchewan](https://ca.rockhoundmaps.com/locations/big-muddy-castle-butte-saskatchewan/): Sandstone, Glacial Erratics, Claystone; access: permission; nearest community Bengough.
+- [Burgess Shale and Yoho, British Columbia](https://ca.rockhoundmaps.com/locations/burgess-shale-yoho-british-columbia/): Fossils, Trilobites, Shale; access: look; nearest community Field.
+- [Burin Peninsula Fossil Country, Newfoundland and Labrador](https://ca.rockhoundmaps.com/locations/burin-peninsula-newfoundland-and-labrador/): Trace Fossils, Ediacaran–Cambrian Boundary Fossils; access: look; nearest community Fortune.
+- [Campbellton Fossil Country, New Brunswick](https://ca.rockhoundmaps.com/locations/campbellton-fossils-new-brunswick/): Devonian Fish Fossils, Eurypterids, Early Land Plants; access: look; nearest community Campbellton.
 - [Cape Blomidon, Nova Scotia](https://ca.rockhoundmaps.com/locations/blomidon-nova-scotia/): Amethyst, Agate, Zeolites; access: look; nearest community Blomidon Provincial Park.
 - [Cape d'Or, Nova Scotia](https://ca.rockhoundmaps.com/locations/cape-dor-nova-scotia/): Zeolites, Agate, Amethyst, Native Copper; access: claim; nearest community Advocate Harbour.
 - [Cape Enrage, New Brunswick](https://ca.rockhoundmaps.com/locations/cape-enrage-new-brunswick/): Fossils, Agate, Jasper; access: look; nearest community Alma.
 - [Cassiar Jade Country, British Columbia](https://ca.rockhoundmaps.com/locations/cassiar-jade-british-columbia/): Nephrite Jade; access: claim; nearest community Dease Lake.
+- [Charlevoix Impact Structure, Québec](https://ca.rockhoundmaps.com/locations/charlevoix-quebec/): Shatter Cones, Impact Breccia, Suevite, Pseudotachylite, Impact Melt; access: look; nearest community La Malbaie.
+- [Cobalt Silver District, Ontario](https://ca.rockhoundmaps.com/locations/cobalt-silver-ontario/): Native Silver, Erythrite, Skutterudite, Nickeline, Calcite; access: claim; nearest community Cobalt.
 - [Dawson City Free Claim No. 6, Yukon](https://ca.rockhoundmaps.com/locations/dawson-city-free-claim-yukon/): Placer Gold; access: crown; nearest community Dawson City.
 - [Dinosaur Provincial Park, Alberta](https://ca.rockhoundmaps.com/locations/dinosaur-provincial-park-alberta/): Fossils; access: look; nearest community Patricia.
 - [Drumheller Badlands, Alberta](https://ca.rockhoundmaps.com/locations/drumheller-badlands-alberta/): Fossils, Petrified Wood, Ironstone; access: look; nearest community Drumheller.
 - [Eastend and Cypress Hills, Saskatchewan](https://ca.rockhoundmaps.com/locations/eastend-cypress-hills-saskatchewan/): Agate, Chalcedony, Jasper, Petrified Wood, Fossils; access: permission; nearest community Eastend.
+- [Five Islands–Economy Shore, Nova Scotia](https://ca.rockhoundmaps.com/locations/five-islands-economy-nova-scotia/): Stilbite, Chabazite, Agate, Calcite; access: permission; nearest community Five Islands.
+- [Flin Flon–Snow Lake District, Manitoba](https://ca.rockhoundmaps.com/locations/flin-flon-snow-lake-manitoba/): Chalcopyrite, Sphalerite, Pyrite, Gold, Silver; access: claim; nearest community Flin Flon.
+- [Frank Slide and Crowsnest Pass, Alberta](https://ca.rockhoundmaps.com/locations/frank-slide-crowsnest-alberta/): Limestone, Coal; access: look; nearest community Frank.
 - [Fraser River Bars, British Columbia](https://ca.rockhoundmaps.com/locations/fraser-river-bars-british-columbia/): Agate, Jasper, Nephrite Jade, Gold; access: claim; nearest community Hope.
 - [Grand Manan Island, New Brunswick](https://ca.rockhoundmaps.com/locations/grand-manan-new-brunswick/): Agate, Jasper, Chalcedony, Amethyst, Zeolites; access: claim; nearest community North Head.
+- [Grasslands–Frenchman River, Saskatchewan](https://ca.rockhoundmaps.com/locations/grasslands-frenchman-river-saskatchewan/): Fossils, Badlands; access: look; nearest community Val Marie.
 - [Gros Morne National Park, Newfoundland and Labrador](https://ca.rockhoundmaps.com/locations/gros-morne-newfoundland-and-labrador/): Peridotite, Serpentinite, Fossils; access: look; nearest community Rocky Harbour.
+- [Hopewell Rocks, New Brunswick](https://ca.rockhoundmaps.com/locations/hopewell-rocks-new-brunswick/): Conglomerate, Sandstone, Mudstone; access: look; nearest community Hopewell Cape.
 - [Hungry Hollow, Ontario](https://ca.rockhoundmaps.com/locations/hungry-hollow-ontario/): Brachiopods, Corals, Trilobites, Crinoids; access: permission; nearest community Arkona.
 - [Iqaluit, Nunavut](https://ca.rockhoundmaps.com/locations/iqaluit-nunavut/): Soapstone, Serpentinite, Garnet, Quartz; access: permission; nearest community Iqaluit.
 - [Joggins Fossil Cliffs, Nova Scotia](https://ca.rockhoundmaps.com/locations/joggins-fossil-cliffs-nova-scotia/): Carboniferous Fossils; access: look; nearest community Joggins.
 - [Kamloops Agate and Opal Country, British Columbia](https://ca.rockhoundmaps.com/locations/kamloops-agate-opal-british-columbia/): Agate, Common Opal, Amethyst, Zeolites, Petrified Wood; access: claim; nearest community Kamloops.
+- [Kluane National Park and Reserve, Yukon](https://ca.rockhoundmaps.com/locations/kluane-yukon/): Granite, Volcanic Ash, Glacial Erratics; access: look; nearest community Haines Junction.
+- [Labrador West Iron Country, Newfoundland and Labrador](https://ca.rockhoundmaps.com/locations/labrador-west-iron-newfoundland-and-labrador/): Specular Hematite, Magnetite, Iron Formation; access: permission; nearest community Labrador City.
 - [Labradorite Country near Nain, Newfoundland and Labrador](https://ca.rockhoundmaps.com/locations/labradorite-nain-newfoundland-and-labrador/): Labradorite; access: permission; nearest community Nain.
+- [Lake Diefenbaker Shore Country, Saskatchewan](https://ca.rockhoundmaps.com/locations/lake-diefenbaker-saskatchewan/): Agate, Petrified Wood, Chalcedony; access: permission; nearest community Swift Current.
 - [Lake Superior Shorelines, Ontario](https://ca.rockhoundmaps.com/locations/lake-superior-shorelines-ontario/): Agate, Jasper, Thomsonite; access: crown; nearest community Wawa.
 - [Lillooet Jade and Agate Country, British Columbia](https://ca.rockhoundmaps.com/locations/lillooet-jade-agate-british-columbia/): Nephrite Jade, Agate, Jasper; access: claim; nearest community Lillooet.
 - [Miguasha National Park, Québec](https://ca.rockhoundmaps.com/locations/miguasha-quebec/): Devonian Fish Fossils; access: look; nearest community Nouvelle.
 - [Mistaken Point Ecological Reserve, Newfoundland and Labrador](https://ca.rockhoundmaps.com/locations/mistaken-point-newfoundland-and-labrador/): Ediacaran Fossils; access: look; nearest community Trepassey.
 - [Mont Lyall Agate Mine, Québec](https://ca.rockhoundmaps.com/locations/mont-lyall-quebec/): Agate Geodes, Amethyst, Smoky Quartz, Carnelian, Jasper; access: fee; nearest community Sainte-Anne-des-Monts.
 - [Mont Saint-Hilaire, Québec](https://ca.rockhoundmaps.com/locations/mont-saint-hilaire-quebec/): Serandite, Analcime, Aegirine, Carletonite, Rare Minerals; access: permission; nearest community Mont-Saint-Hilaire.
+- [Nahanni National Park Reserve, Northwest Territories](https://ca.rockhoundmaps.com/locations/nahanni-northwest-territories/): Limestone Karst, Tufa, Granite; access: look; nearest community Fort Simpson.
 - [Parrsboro Shore, Nova Scotia](https://ca.rockhoundmaps.com/locations/parrsboro-shore-nova-scotia/): Zeolites, Amethyst, Agate, Jasper, Calcite; access: claim; nearest community Parrsboro.
+- [Pipestone Creek Dinosaur Country, Alberta](https://ca.rockhoundmaps.com/locations/pipestone-creek-grande-prairie-alberta/): Fossils, Dinosaur Bone; access: look; nearest community Grande Prairie.
+- [Point Prim–Orwell Fossil Shore, Prince Edward Island](https://ca.rockhoundmaps.com/locations/point-prim-orwell-prince-edward-island/): Fossil Trackways, Walchia Plant Fossils, Red Sandstone; access: look; nearest community Point Prim.
 - [Prince Edward Island Beaches, Prince Edward Island](https://ca.rockhoundmaps.com/locations/prince-edward-island-beaches/): Glacial Erratics, Sandstone, Fossil Trackways; access: look; nearest community Charlottetown.
 - [Quadeville Beryl Pit, Ontario](https://ca.rockhoundmaps.com/locations/quadeville-beryl-ontario/): Beryl, Aquamarine, Feldspar, Quartz; access: permission; nearest community Quadeville.
+- [Rankin Inlet (Kangiqliniq), Nunavut](https://ca.rockhoundmaps.com/locations/rankin-inlet-nunavut/): Nickel, Copper, Gold, Soapstone; access: permission; nearest community Rankin Inlet.
 - [Souris Agate Pits, Manitoba](https://ca.rockhoundmaps.com/locations/souris-agate-pits-manitoba/): Prairie Agate, Moss Agate, Jasper, Petrified Wood; access: fee; nearest community Souris.
+- [Stonehammer Geopark, Saint John, New Brunswick](https://ca.rockhoundmaps.com/locations/stonehammer-saint-john-new-brunswick/): Stromatolites, Cambrian Trilobites, Marble; access: look; nearest community Saint John.
+- [Sudbury Impact Structure, Ontario](https://ca.rockhoundmaps.com/locations/sudbury-impact-ontario/): Pentlandite, Chalcopyrite, Pyrrhotite, Norite, Shatter Cones; access: look; nearest community Greater Sudbury.
+- [Sydney Coalfield Fossil Shore, Nova Scotia](https://ca.rockhoundmaps.com/locations/sydney-coal-cape-breton-nova-scotia/): Carboniferous Plant Fossils, Coal, Fossil Trackways; access: look; nearest community Sydney Mines.
+- [Thetford–Val-des-Sources, Québec](https://ca.rockhoundmaps.com/locations/thetford-val-des-sources-quebec/): Chrysotile, Grossular, Vesuvianite, Prehnite, Pectolite; access: look; nearest community Thetford Mines.
 - [Thunder Bay Amethyst District, Ontario](https://ca.rockhoundmaps.com/locations/thunder-bay-amethyst-ontario/): Amethyst, Quartz, Hematite; access: fee; nearest community Thunder Bay.
+- [Tyndall and Garson Stone Country, Manitoba](https://ca.rockhoundmaps.com/locations/tyndall-garson-manitoba/): Tyndall Stone, Fossil Corals, Cephalopods, Receptaculitids, Dolomitic Limestone; access: permission; nearest community Garson.
 - [Vancouver Island Beaches, British Columbia](https://ca.rockhoundmaps.com/locations/vancouver-island-british-columbia/): Dallasite, Rhodonite, Flowerstone, Jasper, Agate; access: claim; nearest community Nanaimo.
+- [Whiteshell–Lac du Bonnet, Manitoba](https://ca.rockhoundmaps.com/locations/whiteshell-lac-du-bonnet-manitoba/): Beryl, Spodumene, Lepidolite, Tourmaline, Smoky Quartz; access: claim; nearest community Lac du Bonnet.
+- [Writing-on-Stone / Áísínai'pi, Alberta](https://ca.rockhoundmaps.com/locations/writing-on-stone-alberta/): Sandstone, Hoodoos; access: look; nearest community Milk River.
 - [Yellowknife, Northwest Territories](https://ca.rockhoundmaps.com/locations/yellowknife-northwest-territories/): Beryl, Tourmaline, Feldspar, Mica, Gold; access: permission; nearest community Yellowknife.
 
 ## Near-city guides
@@ -85,11 +116,231 @@ Last reviewed: 2026-12-19. Access and rules change. Always confirm with the land
 - [Rockhounding near Moncton](https://ca.rockhoundmaps.com/near/moncton-new-brunswick/)
 - [Rockhounding near St. John's](https://ca.rockhoundmaps.com/near/st-johns-newfoundland-and-labrador/)
 - [Rockhounding near Whitehorse](https://ca.rockhoundmaps.com/near/whitehorse-yukon/)
+- [Rockhounding near Prince George](https://ca.rockhoundmaps.com/near/prince-george-british-columbia/)
+- [Rockhounding near Red Deer](https://ca.rockhoundmaps.com/near/red-deer-alberta/)
+- [Rockhounding near Yellowknife](https://ca.rockhoundmaps.com/near/yellowknife-northwest-territories/)
+- [Rockhounding near Iqaluit](https://ca.rockhoundmaps.com/near/iqaluit-nunavut/)
+- [Rockhounding near Brandon](https://ca.rockhoundmaps.com/near/brandon-manitoba/)
+- [Rockhounding near Thunder Bay](https://ca.rockhoundmaps.com/near/thunder-bay-ontario/)
+- [Rockhounding near Sudbury](https://ca.rockhoundmaps.com/near/sudbury-ontario/)
+- [Rockhounding near Sherbrooke](https://ca.rockhoundmaps.com/near/sherbrooke-quebec/)
+- [Rockhounding near Charlottetown](https://ca.rockhoundmaps.com/near/charlottetown-prince-edward-island/)
+- [Rockhounding near Saint John](https://ca.rockhoundmaps.com/near/saint-john-new-brunswick/)
+- [Rockhounding near Sydney](https://ca.rockhoundmaps.com/near/sydney-nova-scotia/)
+- [Rockhounding near Corner Brook](https://ca.rockhoundmaps.com/near/corner-brook-newfoundland-and-labrador/)
+
+## Fee digs and guided collecting
+- [Thunder Bay Amethyst Mines Fee Dig Guide](https://ca.rockhoundmaps.com/fee-digs/thunder-bay-amethyst-mines/)
+- [Princess Sodalite Rock Farm Fee Dig Guide](https://ca.rockhoundmaps.com/fee-digs/princess-sodalite-rock-farm/)
+- [Mont Lyall Agate Fee Dig Guide](https://ca.rockhoundmaps.com/fee-digs/mont-lyall-agate/)
+- [Souris Agate Pits Fee Dig Guide](https://ca.rockhoundmaps.com/fee-digs/souris-agate-pits/)
+- [Quadeville Beryl Pit Fee Dig Guide](https://ca.rockhoundmaps.com/fee-digs/quadeville-beryl-pit/)
+- [Dark Star Crystal Mines Fee Dig Guide](https://ca.rockhoundmaps.com/fee-digs/dark-star-crystal-mines/)
+- [Lakeside Gems Geologist-Led Field Trips Guide](https://ca.rockhoundmaps.com/fee-digs/lakeside-gems-field-trips/)
+- [Yours Outdoors Rock Hounding Guide](https://ca.rockhoundmaps.com/fee-digs/yours-outdoors-rock-hounding/)
+- [Rock Glen Fossil Collecting Guide](https://ca.rockhoundmaps.com/fee-digs/rock-glen-fossil-collecting/)
+- [Cristal du Lac Quartz Mine Excursion Guide](https://ca.rockhoundmaps.com/fee-digs/cristal-du-lac-quartz-mine/)
+- [Fundy Treasures Guided Mineral Collecting Guide](https://ca.rockhoundmaps.com/fee-digs/fundy-treasures-tours/)
+- [Klinker Opal Property Fee Dig Guide](https://ca.rockhoundmaps.com/fee-digs/klinker-opal-property/)
+- [Goldbottom Mine Tours and Gold Panning Guide](https://ca.rockhoundmaps.com/fee-digs/goldbottom-mine-tours/)
+- [Barkerville Eldorado Gold Panning Guide](https://ca.rockhoundmaps.com/fee-digs/barkerville-gold-panning/)
+- [Gold River Gold Panning Adventures Guide](https://ca.rockhoundmaps.com/fee-digs/gold-river-panning-adventures/)
+- [Britannia Mine Museum Gold Panning Guide](https://ca.rockhoundmaps.com/fee-digs/britannia-mine-museum-panning/)
+
+## Mineral profiles
+- [Amethyst Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/amethyst/)
+- [Agate Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/agate/)
+- [Jade Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/jade/)
+- [Sodalite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/sodalite/)
+- [Labradorite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/labradorite/)
+- [Quartz Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/quartz/)
+- [Fluorite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/fluorite/)
+- [Apatite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/apatite/)
+- [Beryl Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/beryl/)
+- [Stilbite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/stilbite/)
+- [Pyrite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/pyrite/)
+- [Garnet Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/garnet/)
+- [Calcite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/calcite/)
+- [Chalcedony Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/chalcedony/)
+- [Copper Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/copper/)
+- [Diamond Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/diamond/)
+- [Dolomite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/dolomite/)
+- [Galena Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/galena/)
+- [Gypsum Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/gypsum/)
+- [Hematite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/hematite/)
+- [Jasper Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/jasper/)
+- [Magnetite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/magnetite/)
+- [Malachite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/malachite/)
+- [Moonstone Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/moonstone/)
+- [Obsidian Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/obsidian/)
+- [Olivine and Peridot Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/olivine-peridot/)
+- [Opal Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/opal/)
+- [Petrified Wood Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/petrified-wood/)
+- [Rhodonite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/rhodonite/)
+- [Selenite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/selenite/)
+- [Serpentine Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/serpentine/)
+- [Silver Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/silver/)
+- [Tourmaline Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/tourmaline/)
+- [Turquoise Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/turquoise/)
+- [Unakite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/unakite/)
+- [Ammolite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/ammolite/)
+- [Gold Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/gold/)
+- [Feldspar Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/feldspar/)
+- [Mica Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/mica/)
+- [Epidote Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/epidote/)
+- [Kyanite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/kyanite/)
+- [Vesuvianite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/vesuvianite/)
+- [Prehnite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/prehnite/)
+- [Heulandite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/heulandite/)
+- [Barite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/barite/)
+- [Spodumene Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/spodumene/)
+- [Hackmanite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/hackmanite/)
+- [Actinolite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/actinolite/)
+- [Albite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/albite/)
+- [Analcime Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/analcime/)
+- [Aragonite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/aragonite/)
+- [Azurite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/azurite/)
+- [Bornite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/bornite/)
+- [Brucite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/brucite/)
+- [Celestine Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/celestine/)
+- [Chabazite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/chabazite/)
+- [Chalcopyrite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/chalcopyrite/)
+- [Chlorite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/chlorite/)
+- [Chrysocolla Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/chrysocolla/)
+- [Cinnabar Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/cinnabar/)
+- [Corundum Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/corundum/)
+- [Datolite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/datolite/)
+- [Diopside Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/diopside/)
+- [Grossular Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/grossular/)
+- [Laumontite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/laumontite/)
+- [Lepidolite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/lepidolite/)
+- [Microcline Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/microcline/)
+- [Natrolite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/natrolite/)
+- [Pectolite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/pectolite/)
+- [Phlogopite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/phlogopite/)
+- [Rutile Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/rutile/)
+- [Scheelite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/scheelite/)
+- [Siderite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/siderite/)
+- [Sphalerite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/sphalerite/)
+- [Staurolite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/staurolite/)
+- [Titanite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/titanite/)
+- [Topaz Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/topaz/)
+- [Tremolite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/tremolite/)
+- [Wavellite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/wavellite/)
+- [Wollastonite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/wollastonite/)
+- [Zircon Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/zircon/)
+- [Zoisite Identification and Canadian Localities](https://ca.rockhoundmaps.com/rocks/zoisite/)
+
+## Tools
+- [Choosing and Using a Rock Hammer in Canada](https://ca.rockhoundmaps.com/tools/rock-hammer/)
+- [Choosing and Using a Gold Pan in Canada](https://ca.rockhoundmaps.com/tools/gold-pan/)
+- [Choosing and Using a UV Light for Minerals in Canada](https://ca.rockhoundmaps.com/tools/uv-light/)
+- [Choosing and Using a Rock Tumbler in Canada](https://ca.rockhoundmaps.com/tools/rock-tumbler/)
+- [Choosing and Using a Lapidary Saw in Canada](https://ca.rockhoundmaps.com/tools/lapidary-saw/)
+- [Choosing and Using a Hardness Test Kit in Canada](https://ca.rockhoundmaps.com/tools/hardness-test-kit/)
+
+## Techniques
+- [How to Tumble Rocks: Stages and Stone Choices](https://ca.rockhoundmaps.com/techniques/rock-tumbling/)
+- [How Do You Slab Rough Stone Without Wasting It?](https://ca.rockhoundmaps.com/techniques/slabbing-and-cutting/)
+- [How Is a Cabochon Cut From a Slab?](https://ca.rockhoundmaps.com/techniques/cabochon-cutting/)
+- [How Do You Polish Stone Without Scratching It?](https://ca.rockhoundmaps.com/techniques/polishing-stone/)
+- [What Does Faceting a Gemstone Actually Involve?](https://ca.rockhoundmaps.com/techniques/faceting/)
+- [Why Do Some Minerals Glow Under Ultraviolet Light?](https://ca.rockhoundmaps.com/techniques/uv-fluorescence-testing/)
+- [How Do You Pan for Gold Without Breaking the Rules?](https://ca.rockhoundmaps.com/techniques/gold-panning/)
+- [When Is Sluicing Allowed, and How Is It Done?](https://ca.rockhoundmaps.com/techniques/sluicing/)
+- [How Do You Clean a Specimen Without Ruining It?](https://ca.rockhoundmaps.com/techniques/cleaning-specimens/)
+- [How to Trim and Split Rough Stone Without Ruining the Specimen](https://ca.rockhoundmaps.com/techniques/trimming-and-splitting/)
+- [How to Drill a Hole in Stone Without Cracking It](https://ca.rockhoundmaps.com/techniques/drilling-stone/)
+- [How to Wire Wrap a Cabochon So the Stone Stays Put](https://ca.rockhoundmaps.com/techniques/wire-wrapping/)
+- [How to Carve Stone Step by Step with Wet Rotary Tools](https://ca.rockhoundmaps.com/techniques/carving-stone/)
+- [How to Do Hardness and Streak Tests Without Misreading Them](https://ca.rockhoundmaps.com/techniques/hardness-and-streak-testing/)
+- [How to Measure a Mineral's Specific Gravity with a Scale and Water](https://ca.rockhoundmaps.com/techniques/specific-gravity-testing/)
+- [How to Photograph Mineral Specimens with Honest Colour and Scale](https://ca.rockhoundmaps.com/techniques/photographing-specimens/)
+- [How to Label and Store a Rock and Mineral Collection](https://ca.rockhoundmaps.com/techniques/labelling-and-storing-collections/)
+
+## Clubs by province
+- [Rock and Mineral Clubs in British Columbia](https://ca.rockhoundmaps.com/clubs/british-columbia/)
+- [Rock and Lapidary Clubs in Alberta](https://ca.rockhoundmaps.com/clubs/alberta/)
+- [Rock and Gem Clubs in Saskatchewan](https://ca.rockhoundmaps.com/clubs/saskatchewan/)
+- [Mineral Clubs in Manitoba](https://ca.rockhoundmaps.com/clubs/manitoba/)
+- [Rock and Mineral Clubs in Ontario](https://ca.rockhoundmaps.com/clubs/ontario/)
+- [Mineral Clubs in Quebec (Clubs de minéralogie)](https://ca.rockhoundmaps.com/clubs/quebec/)
+- [Rock and Mineral Clubs in New Brunswick](https://ca.rockhoundmaps.com/clubs/new-brunswick/)
+- [Mineral and Gem Clubs in Nova Scotia](https://ca.rockhoundmaps.com/clubs/nova-scotia/)
+- [Rock and Mineral Clubs in Prince Edward Island](https://ca.rockhoundmaps.com/clubs/prince-edward-island/)
+- [Rock Clubs in Newfoundland and Labrador](https://ca.rockhoundmaps.com/clubs/newfoundland-and-labrador/)
+- [Rock and Mineral Clubs in Yukon](https://ca.rockhoundmaps.com/clubs/yukon/)
+- [Rock Clubs in the Northwest Territories and Nunavut](https://ca.rockhoundmaps.com/clubs/northwest-territories-nunavut/)
+
+## Gold panning by province and territory
+- [Can You Pan for Gold in British Columbia Without a Certificate?](https://ca.rockhoundmaps.com/gold-panning/british-columbia/)
+- [Is Recreational Gold Panning Legal in Alberta?](https://ca.rockhoundmaps.com/gold-panning/alberta/)
+- [Can You Pan for Gold in Saskatchewan?](https://ca.rockhoundmaps.com/gold-panning/saskatchewan/)
+- [Can You Pan for Gold in Manitoba?](https://ca.rockhoundmaps.com/gold-panning/manitoba/)
+- [Can You Pan for Gold in Ontario as a Hobby?](https://ca.rockhoundmaps.com/gold-panning/ontario/)
+- [Can You Pan for Gold (Orpaillage) in Quebec?](https://ca.rockhoundmaps.com/gold-panning/quebec/)
+- [Can You Pan for Gold in New Brunswick?](https://ca.rockhoundmaps.com/gold-panning/new-brunswick/)
+- [Can You Pan for Gold in Nova Scotia?](https://ca.rockhoundmaps.com/gold-panning/nova-scotia/)
+- [Can You Pan for Gold in Prince Edward Island?](https://ca.rockhoundmaps.com/gold-panning/prince-edward-island/)
+- [Can You Pan for Gold in Newfoundland and Labrador?](https://ca.rockhoundmaps.com/gold-panning/newfoundland-and-labrador/)
+- [Where Can You Pan for Gold Recreationally in Yukon?](https://ca.rockhoundmaps.com/gold-panning/yukon/)
+- [Can You Pan for Gold in the Northwest Territories?](https://ca.rockhoundmaps.com/gold-panning/northwest-territories/)
+- [Can You Pan for Gold in Nunavut?](https://ca.rockhoundmaps.com/gold-panning/nunavut/)
+
+## Fossil guides
+- [Can You Keep a Dinosaur Fossil Found in Alberta?](https://ca.rockhoundmaps.com/fossils/alberta-dinosaur-fossils/)
+- [How Do You Visit the Burgess Shale Without Collecting?](https://ca.rockhoundmaps.com/fossils/burgess-shale-british-columbia/)
+- [What Fossils Can You Collect in British Columbia?](https://ca.rockhoundmaps.com/fossils/british-columbia-fossil-collecting/)
+- [Can You Collect Fossils at Joggins, Nova Scotia?](https://ca.rockhoundmaps.com/fossils/joggins-nova-scotia/)
+- [Why Is Miguasha's Fish Fossil Cliff Look-Only?](https://ca.rockhoundmaps.com/fossils/miguasha-quebec/)
+- [How Do You See Mistaken Point's Ediacaran Fossils?](https://ca.rockhoundmaps.com/fossils/mistaken-point-newfoundland-and-labrador/)
+- [Can You Collect Fossils on Anticosti Island, Quebec?](https://ca.rockhoundmaps.com/fossils/anticosti-quebec-fossils/)
+- [Where Can You Legally Collect Fossils in Ontario?](https://ca.rockhoundmaps.com/fossils/ontario-fossil-collecting/)
+- [Can You Collect Fossils in Manitoba?](https://ca.rockhoundmaps.com/fossils/manitoba-fossils/)
+- [Can You Collect Dinosaur Fossils in Saskatchewan?](https://ca.rockhoundmaps.com/fossils/saskatchewan-fossils/)
+- [How Does New Brunswick's Amateur Fossil Permit Work?](https://ca.rockhoundmaps.com/fossils/new-brunswick-fossils/)
+- [What Do You Do With a Fossil Found on Prince Edward Island?](https://ca.rockhoundmaps.com/fossils/prince-edward-island-fossils/)
+- [What Are the Fossil Rules in Canada's Three Territories?](https://ca.rockhoundmaps.com/fossils/northern-fossils-territories/)
+- [How Do You Tell a Real Fossil From a Look-Alike Rock?](https://ca.rockhoundmaps.com/fossils/identifying-fossils/)
+- [How Do You Clean and Care for a Fossil Safely?](https://ca.rockhoundmaps.com/fossils/fossil-preparation-and-care/)
+
+## Show guides
+- [Bancroft Rockhound Gemboree, Ontario](https://ca.rockhoundmaps.com/shows/bancroft-rockhound-gemboree/)
+- [BC Gem Show 2027, Chilliwack, British Columbia](https://ca.rockhoundmaps.com/shows/bc-gem-show/)
+- [Nova Scotia Gem and Mineral Show, Parrsboro](https://ca.rockhoundmaps.com/shows/parrsboro-gem-and-mineral-show/)
+
+## Museum guides
+- [Royal BC Museum, Victoria, British Columbia](https://ca.rockhoundmaps.com/museums/royal-bc-museum/)
+- [Pacific Museum of Earth, Vancouver, British Columbia](https://ca.rockhoundmaps.com/museums/pacific-museum-of-earth/)
+- [Royal Tyrrell Museum, Drumheller, Alberta](https://ca.rockhoundmaps.com/museums/royal-tyrrell-museum/)
+- [Philip J. Currie Dinosaur Museum, Wembley, Alberta](https://ca.rockhoundmaps.com/museums/philip-j-currie-dinosaur-museum/)
+- [T. rex Discovery Centre, Eastend, Saskatchewan](https://ca.rockhoundmaps.com/museums/t-rex-discovery-centre/)
+- [Royal Saskatchewan Museum, Regina, Saskatchewan](https://ca.rockhoundmaps.com/museums/royal-saskatchewan-museum/)
+- [Manitoba Museum, Winnipeg, Manitoba](https://ca.rockhoundmaps.com/museums/manitoba-museum/)
+- [Canadian Fossil Discovery Centre, Morden, Manitoba](https://ca.rockhoundmaps.com/museums/canadian-fossil-discovery-centre/)
+- [Royal Ontario Museum, Toronto, Ontario](https://ca.rockhoundmaps.com/museums/royal-ontario-museum/)
+- [Canadian Museum of Nature, Ottawa, Ontario](https://ca.rockhoundmaps.com/museums/canadian-museum-of-nature/)
+- [Bancroft Gem and Mineral Museum, Bancroft, Ontario](https://ca.rockhoundmaps.com/museums/bancroft-mineral-museum/)
+- [University of Waterloo Earth Sciences Museum, Ontario](https://ca.rockhoundmaps.com/museums/university-of-waterloo-earth-sciences-museum/)
+- [Musée de géologie René-Bureau, Quebec City, Quebec](https://ca.rockhoundmaps.com/museums/musee-de-geologie-rene-bureau/)
+- [Musée Minéro, Thetford Mines, Quebec](https://ca.rockhoundmaps.com/museums/musee-minero-thetford-mines/)
+- [Redpath Museum, Montreal, Quebec](https://ca.rockhoundmaps.com/museums/redpath-museum/)
+- [Quartermain Earth Science Centre, Fredericton, New Brunswick](https://ca.rockhoundmaps.com/museums/quartermain-earth-science-centre/)
+- [Fundy Geological Museum, Parrsboro, Nova Scotia](https://ca.rockhoundmaps.com/museums/fundy-geological-museum/)
+- [Museum of Natural History, Halifax, Nova Scotia](https://ca.rockhoundmaps.com/museums/nova-scotia-museum-of-natural-history/)
+- [PEI Museum and Heritage Foundation, Charlottetown, PEI](https://ca.rockhoundmaps.com/museums/pei-museum-and-heritage-foundation/)
+- [Johnson Geo Centre, St. John's, Newfoundland and Labrador](https://ca.rockhoundmaps.com/museums/johnson-geo-centre/)
+- [Gateway Labrador, Labrador City, Newfoundland and Labrador](https://ca.rockhoundmaps.com/museums/gateway-labrador/)
+- [Yukon Beringia Interpretive Centre, Whitehorse, Yukon](https://ca.rockhoundmaps.com/museums/yukon-beringia-interpretive-centre/)
+- [Prince of Wales Northern Heritage Centre, Yellowknife, NWT](https://ca.rockhoundmaps.com/museums/prince-of-wales-northern-heritage-centre/)
+- [Nunatta Sunakkutaangit Museum, Iqaluit, Nunavut](https://ca.rockhoundmaps.com/museums/nunatta-sunakkutaangit-museum/)
 
 ## Facts worth citing
 - Canada has no single national rockhounding permit. Provinces and territories set mineral and fossil rules.
 - Collecting rocks, minerals and fossils is prohibited in Canada's national parks; treat them as look-only.
 - Ontario's Hobby Mineral Collecting Policy uses enforcement discretion for personal hand collecting — hand tools, an amount one person can carry unassisted, required consents, not for sale (updated 2023-08-16).
+- Recreational hand panning needs no licence in Alberta (sluicing does; dredging prohibited), is pan-only in Saskatchewan, pan-and-shovel in B.C. and Yukon, and requires a prospecting licence in New Brunswick (checked 2026-12-19).
+- Nova Scotia beach material removal requires ministerial permission under the Beaches Act, beyond a 500 g hand-collected Crown-land souvenir allowance below ordinary high water mark.
 - Alberta fossils belong to the province; surface collecting only without a permit, and a disposition certificate is needed to own, sell or remove them.
 - Check mining titles before collecting: MLAS (Ontario), Mineral Titles Online (British Columbia), GESTIM (Québec), and provincial equivalents elsewhere. Claimed ground requires the holder's consent.
 - Bancroft, Ontario, calls itself the Mineral Capital of Canada; its CN Rock Pile is a free public collecting site published by the town.
