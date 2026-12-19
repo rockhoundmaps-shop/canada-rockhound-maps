@@ -2,7 +2,7 @@
 
 > Province guides, collecting-rule summaries, location guides and an interactive map for rockhounding (recreational rock, mineral and fossil collecting) in Canada. Every guide labels access as Crown land (verify status), claim-sensitive, permission required, fee site or look-only, links official sources, and shows a review date. Map pins mark the nearest community or park, never a collecting spot, and never permission to collect.
 
-French edition (Quebec-first, 56 pages): https://ca.rockhoundmaps.com/fr/ — French llms.txt at https://ca.rockhoundmaps.com/fr/llms.txt.
+French edition (Quebec-first, 64 pages): https://ca.rockhoundmaps.com/fr/ — French llms.txt at https://ca.rockhoundmaps.com/fr/llms.txt.
 
 Last reviewed: 2026-12-19. Access and rules change. Always confirm with the land manager, operator or official title system. Canadian spelling; distances in kilometres.
 
