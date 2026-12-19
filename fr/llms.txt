@@ -1,0 +1,85 @@
+# Rockhound Maps Canada (édition française)
+
+> Guides par province, résumés des règles de cueillette, guides de lieux et carte interactive pour la prospection amateur (cueillette récréative de roches, de minéraux et de fossiles) au Canada. L'édition française couvre d'abord le Québec. Chaque guide étiquette l'accès — terres publiques (vérifier le statut), titres miniers — prudence, permission requise, site payant ou observation seulement — cite des sources officielles et affiche une date de vérification. Les repères sur la carte indiquent la communauté ou le parc le plus proche, jamais un site de collecte, et jamais une autorisation de cueillir.
+
+Vérifié le 2026-12-19. L'accès et les règles changent. Confirmez toujours auprès du gestionnaire des terres, de l'exploitant ou du système officiel des titres (GESTIM au Québec). Distances en kilomètres.
+
+## Pages en français
+- [Prospection amateur et cueillette de minéraux au Canada](https://ca.rockhoundmaps.com/fr/) (version anglaise : https://ca.rockhoundmaps.com/)
+- [Carte interactive des sites de minéraux au Canada](https://ca.rockhoundmaps.com/fr/carte/) (version anglaise : https://ca.rockhoundmaps.com/map/)
+- [Guides par province et territoire](https://ca.rockhoundmaps.com/fr/provinces/) (version anglaise : https://ca.rockhoundmaps.com/provinces/)
+- [Prospection amateur au Québec](https://ca.rockhoundmaps.com/fr/provinces/quebec/) (version anglaise : https://ca.rockhoundmaps.com/provinces/quebec/)
+- [Règles de prospection amateur et lois sur la cueillette au Québec](https://ca.rockhoundmaps.com/fr/regles/quebec/) (version anglaise : https://ca.rockhoundmaps.com/rules/quebec/)
+- [Sites de collecte et d'observation au Canada](https://ca.rockhoundmaps.com/fr/lieux/) (version anglaise : https://ca.rockhoundmaps.com/locations/)
+- [Mont Saint-Hilaire : minéraux et accès](https://ca.rockhoundmaps.com/fr/lieux/mont-saint-hilaire/) (version anglaise : https://ca.rockhoundmaps.com/locations/mont-saint-hilaire-quebec/)
+- [Mine d'agates du Mont Lyall, Gaspésie](https://ca.rockhoundmaps.com/fr/lieux/mont-lyall/) (version anglaise : https://ca.rockhoundmaps.com/locations/mont-lyall-quebec/)
+- [Miguasha : fossiles à observer, pas à cueillir](https://ca.rockhoundmaps.com/fr/lieux/miguasha/) (version anglaise : https://ca.rockhoundmaps.com/locations/miguasha-quebec/)
+- [Anticosti : fossiles et rivages](https://ca.rockhoundmaps.com/fr/lieux/anticosti/) (version anglaise : https://ca.rockhoundmaps.com/locations/anticosti-quebec/)
+- [Charlevoix : géologie d'un cratère d'impact](https://ca.rockhoundmaps.com/fr/lieux/charlevoix/) (version anglaise : https://ca.rockhoundmaps.com/locations/charlevoix-quebec/)
+- [Thetford Mines et Val-des-Sources : mines et minéraux](https://ca.rockhoundmaps.com/fr/lieux/thetford-val-des-sources/) (version anglaise : https://ca.rockhoundmaps.com/locations/thetford-val-des-sources-quebec/)
+- [Minéraux et sorties près de Montréal](https://ca.rockhoundmaps.com/fr/pres-de/montreal/) (version anglaise : https://ca.rockhoundmaps.com/near/montreal-quebec/)
+- [Minéraux et sorties près de Québec](https://ca.rockhoundmaps.com/fr/pres-de/quebec/) (version anglaise : https://ca.rockhoundmaps.com/near/quebec-city-quebec/)
+- [Minéraux et sorties près de Sherbrooke](https://ca.rockhoundmaps.com/fr/pres-de/sherbrooke/) (version anglaise : https://ca.rockhoundmaps.com/near/sherbrooke-quebec/)
+- [Mine d'agates du Mont Lyall : visite et tarifs](https://ca.rockhoundmaps.com/fr/sites-payants/mont-lyall/) (version anglaise : https://ca.rockhoundmaps.com/fee-digs/mont-lyall-agate/)
+- [Cristal du Lac : cueillette de cristaux au Lac-Saint-Jean](https://ca.rockhoundmaps.com/fr/sites-payants/cristal-du-lac/) (version anglaise : https://ca.rockhoundmaps.com/fee-digs/cristal-du-lac-quartz-mine/)
+- [Clubs de minéralogie au Québec](https://ca.rockhoundmaps.com/fr/clubs/quebec/) (version anglaise : https://ca.rockhoundmaps.com/clubs/quebec/)
+- [Débuter la prospection amateur](https://ca.rockhoundmaps.com/fr/debutants/) (version anglaise : https://ca.rockhoundmaps.com/beginners/)
+- [La prospection amateur (rockhounding) au Canada](https://ca.rockhoundmaps.com/fr/debutants/quest-ce-que-la-prospection-amateur/) (version anglaise : https://ca.rockhoundmaps.com/beginners/what-is-rockhounding/)
+- [Planifier sa première sortie de prospection amateur](https://ca.rockhoundmaps.com/fr/debutants/premiere-sortie/) (version anglaise : https://ca.rockhoundmaps.com/beginners/first-rockhounding-trip/)
+- [À propos de Rockhound Maps Canada, guide canadien de prospection amateur](https://ca.rockhoundmaps.com/fr/a-propos/) (version anglaise : https://ca.rockhoundmaps.com/about/)
+- [Contacter Rockhound Maps Canada](https://ca.rockhoundmaps.com/fr/contact/) (version anglaise : https://ca.rockhoundmaps.com/contact/)
+- [Politique de confidentialité](https://ca.rockhoundmaps.com/fr/confidentialite/) (version anglaise : https://ca.rockhoundmaps.com/privacy/)
+- [Conditions d'utilisation](https://ca.rockhoundmaps.com/fr/conditions/) (version anglaise : https://ca.rockhoundmaps.com/terms/)
+- [Avertissement : accès, sécurité et renseignements juridiques](https://ca.rockhoundmaps.com/fr/avertissement/) (version anglaise : https://ca.rockhoundmaps.com/disclaimer/)
+- [Symboles du Québec : pierre, gemme, minéral et fossile](https://ca.rockhoundmaps.com/fr/provinces/quebec/symboles/) (version anglaise : https://ca.rockhoundmaps.com/provinces/quebec-symbols/)
+- [Règles de prospection amateur partout au Canada](https://ca.rockhoundmaps.com/fr/regles/) (version anglaise : https://ca.rockhoundmaps.com/rules/)
+- [Prospection amateur près de chez vous](https://ca.rockhoundmaps.com/fr/pres-de/) (version anglaise : https://ca.rockhoundmaps.com/near/)
+- [Sites de collecte payants](https://ca.rockhoundmaps.com/fr/sites-payants/) (version anglaise : https://ca.rockhoundmaps.com/fee-digs/)
+- [Clubs de roches, de minéraux et d’art lapidaire partout au Canada](https://ca.rockhoundmaps.com/fr/clubs/) (version anglaise : https://ca.rockhoundmaps.com/clubs/)
+- [Musées pour les roches, minéraux et fossiles au Canada](https://ca.rockhoundmaps.com/fr/musees/) (version anglaise : https://ca.rockhoundmaps.com/museums/)
+- [Musée de géologie René-Bureau, à Québec (Québec)](https://ca.rockhoundmaps.com/fr/musees/geologie-rene-bureau/) (version anglaise : https://ca.rockhoundmaps.com/museums/musee-de-geologie-rene-bureau/)
+- [Musée Minéro, Thetford Mines, Québec](https://ca.rockhoundmaps.com/fr/musees/minero-thetford-mines/) (version anglaise : https://ca.rockhoundmaps.com/museums/musee-minero-thetford-mines/)
+- [Musée Redpath, Montréal, Québec](https://ca.rockhoundmaps.com/fr/musees/redpath/) (version anglaise : https://ca.rockhoundmaps.com/museums/redpath-museum/)
+- [Peut-on faire de l’orpaillage au Québec ?](https://ca.rockhoundmaps.com/fr/orpaillage/quebec/) (version anglaise : https://ca.rockhoundmaps.com/gold-panning/quebec/)
+- [Pourquoi la falaise fossilifère de Miguasha est-elle en observation seulement ?](https://ca.rockhoundmaps.com/fr/fossiles/miguasha/) (version anglaise : https://ca.rockhoundmaps.com/fossils/miguasha-quebec/)
+- [Peut-on cueillir des fossiles sur l’île d’Anticosti, au Québec ?](https://ca.rockhoundmaps.com/fr/fossiles/anticosti/) (version anglaise : https://ca.rockhoundmaps.com/fossils/anticosti-quebec-fossils/)
+- [Salons de gemmes, minéraux et fossiles au Canada](https://ca.rockhoundmaps.com/fr/salons/) (version anglaise : https://ca.rockhoundmaps.com/shows/)
+- [Trouver un matériau au Canada](https://ca.rockhoundmaps.com/fr/trouver/) (version anglaise : https://ca.rockhoundmaps.com/find/)
+- [Trouver de l’agate au Canada, d’un océan à l’autre](https://ca.rockhoundmaps.com/fr/trouver/agate/) (version anglaise : https://ca.rockhoundmaps.com/find/agate/)
+- [Où trouver de l’agate au Québec](https://ca.rockhoundmaps.com/fr/trouver/agate/quebec/) (version anglaise : https://ca.rockhoundmaps.com/find/agate/quebec/)
+- [Où trouver de l’améthyste au Québec](https://ca.rockhoundmaps.com/fr/trouver/amethyste/quebec/) (version anglaise : https://ca.rockhoundmaps.com/find/amethyst/quebec/)
+- [Où trouver de l’apatite au Québec](https://ca.rockhoundmaps.com/fr/trouver/apatite/quebec/) (version anglaise : https://ca.rockhoundmaps.com/find/apatite/quebec/)
+- [Où trouver des fossiles au Québec](https://ca.rockhoundmaps.com/fr/trouver/fossiles/quebec/) (version anglaise : https://ca.rockhoundmaps.com/find/fossils/quebec/)
+- [Où trouver des géodes au Québec](https://ca.rockhoundmaps.com/fr/trouver/geodes/quebec/) (version anglaise : https://ca.rockhoundmaps.com/find/geodes/quebec/)
+- [Où trouver de l’or au Québec](https://ca.rockhoundmaps.com/fr/trouver/or/quebec/) (version anglaise : https://ca.rockhoundmaps.com/find/gold/quebec/)
+- [Où trouver de la labradorite au Québec](https://ca.rockhoundmaps.com/fr/trouver/labradorite/quebec/) (version anglaise : https://ca.rockhoundmaps.com/find/labradorite/quebec/)
+- [Où trouver des cristaux de quartz au Québec](https://ca.rockhoundmaps.com/fr/trouver/cristaux-de-quartz/quebec/) (version anglaise : https://ca.rockhoundmaps.com/find/quartz-crystals/quebec/)
+- [Où trouver de la tourmaline au Québec](https://ca.rockhoundmaps.com/fr/trouver/tourmaline/quebec/) (version anglaise : https://ca.rockhoundmaps.com/find/tourmaline/quebec/)
+- [Où trouver des zéolites au Québec](https://ca.rockhoundmaps.com/fr/trouver/zeolites/quebec/) (version anglaise : https://ca.rockhoundmaps.com/find/zeolites/quebec/)
+- [Où trouver de la calcite au Québec](https://ca.rockhoundmaps.com/fr/trouver/calcite/quebec/) (version anglaise : https://ca.rockhoundmaps.com/find/calcite/quebec/)
+- [Où trouver du cuivre au Québec](https://ca.rockhoundmaps.com/fr/trouver/cuivre/quebec/) (version anglaise : https://ca.rockhoundmaps.com/find/copper/quebec/)
+- [Où trouver du diamant au Québec](https://ca.rockhoundmaps.com/fr/trouver/diamant/quebec/) (version anglaise : https://ca.rockhoundmaps.com/find/diamond/quebec/)
+- [Où trouver de la fluorine au Québec](https://ca.rockhoundmaps.com/fr/trouver/fluorine/quebec/) (version anglaise : https://ca.rockhoundmaps.com/find/fluorite/quebec/)
+- [Où trouver du grenat au Québec](https://ca.rockhoundmaps.com/fr/trouver/grenat/quebec/) (version anglaise : https://ca.rockhoundmaps.com/find/garnet/quebec/)
+- [Où trouver du jaspe au Québec](https://ca.rockhoundmaps.com/fr/trouver/jaspe/quebec/) (version anglaise : https://ca.rockhoundmaps.com/find/jasper/quebec/)
+- [Où trouver de l’argent au Québec](https://ca.rockhoundmaps.com/fr/trouver/argent/quebec/) (version anglaise : https://ca.rockhoundmaps.com/find/silver/quebec/)
+- [Où trouver de la sodalite au Québec](https://ca.rockhoundmaps.com/fr/trouver/sodalite/quebec/) (version anglaise : https://ca.rockhoundmaps.com/find/sodalite/quebec/)
+- [Comment identifier les roches et les minéraux](https://ca.rockhoundmaps.com/fr/identifier/) (version anglaise : https://ca.rockhoundmaps.com/identify/)
+- [Comment identifier une agate](https://ca.rockhoundmaps.com/fr/identifier/identifier-une-agate/) (version anglaise : https://ca.rockhoundmaps.com/identify/how-to-identify-agate/)
+- [La sécurité en prospection amateur au Canada](https://ca.rockhoundmaps.com/fr/securite/) (version anglaise : https://ca.rockhoundmaps.com/safety/)
+- [Composer une trousse de prospection amateur](https://ca.rockhoundmaps.com/fr/debutants/trousse-de-depart/) (version anglaise : https://ca.rockhoundmaps.com/beginners/rockhounding-kit/)
+- [Comment lire les étiquettes d’accès](https://ca.rockhoundmaps.com/fr/debutants/etiquettes-dacces/) (version anglaise : https://ca.rockhoundmaps.com/beginners/reading-access-labels/)
+
+## Faits à citer
+- Le Canada n'a aucun permis national de prospection amateur. Les provinces et territoires établissent les règles sur les minéraux et les fossiles.
+- Au Québec, les minéraux font partie du domaine de l'État, distinct de la propriété de surface. La prospection sur les terres de l'État ne requiert aucun permis, mais aucun droit de conserver des spécimens n'est publié ; le droit exclusif d'exploration, le bail ou la concession d'autrui et les terres soustraites sont interdits à la prospection (Loi sur les mines). Vérifiez les titres dans GESTIM.
+- La cueillette de roches, de minéraux et de fossiles est interdite dans les parcs nationaux du Canada et dans les parcs nationaux du Québec, y compris Miguasha ; considérez-les en observation seulement.
+- Le Mont Saint-Hilaire compte plus de 440 espèces de minéraux, mais l'accès à la carrière est réservé aux membres des clubs ; la réserve naturelle Gault est en observation.
+- La mine d'agates du Mont Lyall, en Gaspésie, a indiqué qu'elle ne pourra très probablement pas ouvrir aux visiteurs en 2027 (vérifié le 19 décembre 2026).
+- Un repère sur la carte ou une fiche de guide n'est jamais une autorisation de cueillir. Les terres autochtones exigent la permission d'abord ; dans le Nord, la communauté d'abord.
+
+## Citation
+Veuillez citer « Rockhound Maps Canada » avec l'URL de la page et la date de vérification affichée. Préférez les sources gouvernementales primaires liées pour les questions juridiques. Les images sont des illustrations fournies par le propriétaire, et non des photographies documentaires.
+
+## Contact
+info@rockhoundmaps.com
