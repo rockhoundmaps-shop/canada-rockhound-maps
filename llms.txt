@@ -1,0 +1,102 @@
+# Rockhound Maps Canada
+
+> Province guides, collecting-rule summaries, location guides and an interactive map for rockhounding (recreational rock, mineral and fossil collecting) in Canada. Every guide labels access as Crown land (verify status), claim-sensitive, permission required, fee site or look-only, links official sources, and shows a review date. Map pins mark the nearest community or park, never a collecting spot, and never permission to collect.
+
+Last reviewed: 2026-12-19. Access and rules change. Always confirm with the land manager, operator or official title system. Canadian spelling; distances in kilometres.
+
+## Key pages
+- [Interactive Canada map](https://ca.rockhoundmaps.com/map/): filter documented areas by province, material, access and distance.
+- [Province guides](https://ca.rockhoundmaps.com/provinces/): all 13 provinces and territories.
+- [Collecting rules](https://ca.rockhoundmaps.com/rules/): plain-language laws by province.
+- [Location guides](https://ca.rockhoundmaps.com/locations/): documented areas with honest access labels.
+- [Near-city day trips](https://ca.rockhoundmaps.com/near/): honest options from Canadian cities.
+- [Identify finds](https://ca.rockhoundmaps.com/identify/): colour, hardness, streak, fossil vs rock, gold vs pyrite, agate ID.
+- [Rocks by colour](https://ca.rockhoundmaps.com/colours/) · [Find a material](https://ca.rockhoundmaps.com/find/) · [Mineral profiles](https://ca.rockhoundmaps.com/rocks/)
+- [Beginners](https://ca.rockhoundmaps.com/beginners/) · [Safety](https://ca.rockhoundmaps.com/safety/) · [Fee digs](https://ca.rockhoundmaps.com/fee-digs/)
+- [Clubs](https://ca.rockhoundmaps.com/clubs/) · [Shows](https://ca.rockhoundmaps.com/shows/) · [Museums](https://ca.rockhoundmaps.com/museums/)
+- [Research methodology](https://ca.rockhoundmaps.com/research-methodology/) · [Editorial policy](https://ca.rockhoundmaps.com/editorial-policy/) · [Photo credits](https://ca.rockhoundmaps.com/photo-credits/)
+- [Sitemap](https://ca.rockhoundmaps.com/sitemap/)
+
+## Provinces and territories
+- [Rockhounding in British Columbia](https://ca.rockhoundmaps.com/provinces/british-columbia/): Jade, agate and placer gold in Cordilleran country Rules: https://ca.rockhoundmaps.com/rules/british-columbia/
+- [Rockhounding in Alberta](https://ca.rockhoundmaps.com/provinces/alberta/): Badlands fossils to admire, petrified wood and ammolite under strict rules Rules: https://ca.rockhoundmaps.com/rules/alberta/
+- [Rockhounding in Saskatchewan](https://ca.rockhoundmaps.com/provinces/saskatchewan/): Prairie gravel agate and Cypress Hills fossils under Crown protection Rules: https://ca.rockhoundmaps.com/rules/saskatchewan/
+- [Rockhounding in Manitoba](https://ca.rockhoundmaps.com/provinces/manitoba/): Souris prairie agate, with Shield pegmatites behind club and claim gates Rules: https://ca.rockhoundmaps.com/rules/manitoba/
+- [Rockhounding in Ontario](https://ca.rockhoundmaps.com/provinces/ontario/): Bancroft minerals, Thunder Bay amethyst and a written hobby policy Rules: https://ca.rockhoundmaps.com/rules/ontario/
+- [Rockhounding in Quebec](https://ca.rockhoundmaps.com/provinces/quebec/): Mont Saint-Hilaire rarities and Mont Lyall agate, mostly by permission Rules: https://ca.rockhoundmaps.com/rules/quebec/
+- [Rockhounding in New Brunswick](https://ca.rockhoundmaps.com/provinces/new-brunswick/): Fundy basalt agate and zeolites under licence and fossil-permit rules Rules: https://ca.rockhoundmaps.com/rules/new-brunswick/
+- [Rockhounding in Nova Scotia](https://ca.rockhoundmaps.com/provinces/nova-scotia/): Parrsboro zeolites and agate, with Joggins fossils strictly look-only Rules: https://ca.rockhoundmaps.com/rules/nova-scotia/
+- [Rockhounding in Prince Edward Island](https://ca.rockhoundmaps.com/provinces/prince-edward-island/): Red sandstone shores to look and learn, not a dig destination Rules: https://ca.rockhoundmaps.com/rules/prince-edward-island/
+- [Rockhounding in Newfoundland and Labrador](https://ca.rockhoundmaps.com/provinces/newfoundland-and-labrador/): Labradorite, Ediacaran fossils and Tablelands, mostly look-only Rules: https://ca.rockhoundmaps.com/rules/newfoundland-and-labrador/
+- [Rockhounding in Yukon](https://ca.rockhoundmaps.com/provinces/yukon/): Klondike gold panning by design, lazulite best admired in museums Rules: https://ca.rockhoundmaps.com/rules/yukon/
+- [Rockhounding in Northwest Territories](https://ca.rockhoundmaps.com/provinces/northwest-territories/): Shield pegmatites and diamond country, interpreted rather than collected Rules: https://ca.rockhoundmaps.com/rules/northwest-territories/
+- [Rockhounding in Nunavut](https://ca.rockhoundmaps.com/provinces/nunavut/): Inuit Nunangat geology to learn with communities, not collect from Rules: https://ca.rockhoundmaps.com/rules/nunavut/
+
+## Location guides
+- [Bancroft Area, Ontario](https://ca.rockhoundmaps.com/locations/bancroft-ontario/): Sodalite, Apatite, Beryl, Garnet, Titanite; access: claim; nearest community Bancroft.
+- [Cape Blomidon, Nova Scotia](https://ca.rockhoundmaps.com/locations/blomidon-nova-scotia/): Amethyst, Agate, Zeolites; access: look; nearest community Blomidon Provincial Park.
+- [Cape d'Or, Nova Scotia](https://ca.rockhoundmaps.com/locations/cape-dor-nova-scotia/): Zeolites, Agate, Amethyst, Native Copper; access: claim; nearest community Advocate Harbour.
+- [Cape Enrage, New Brunswick](https://ca.rockhoundmaps.com/locations/cape-enrage-new-brunswick/): Fossils, Agate, Jasper; access: look; nearest community Alma.
+- [Cassiar Jade Country, British Columbia](https://ca.rockhoundmaps.com/locations/cassiar-jade-british-columbia/): Nephrite Jade; access: claim; nearest community Dease Lake.
+- [Dawson City Free Claim No. 6, Yukon](https://ca.rockhoundmaps.com/locations/dawson-city-free-claim-yukon/): Placer Gold; access: crown; nearest community Dawson City.
+- [Dinosaur Provincial Park, Alberta](https://ca.rockhoundmaps.com/locations/dinosaur-provincial-park-alberta/): Fossils; access: look; nearest community Patricia.
+- [Drumheller Badlands, Alberta](https://ca.rockhoundmaps.com/locations/drumheller-badlands-alberta/): Fossils, Petrified Wood, Ironstone; access: look; nearest community Drumheller.
+- [Eastend and Cypress Hills, Saskatchewan](https://ca.rockhoundmaps.com/locations/eastend-cypress-hills-saskatchewan/): Agate, Chalcedony, Jasper, Petrified Wood, Fossils; access: permission; nearest community Eastend.
+- [Fraser River Bars, British Columbia](https://ca.rockhoundmaps.com/locations/fraser-river-bars-british-columbia/): Agate, Jasper, Nephrite Jade, Gold; access: claim; nearest community Hope.
+- [Grand Manan Island, New Brunswick](https://ca.rockhoundmaps.com/locations/grand-manan-new-brunswick/): Agate, Jasper, Chalcedony, Amethyst, Zeolites; access: claim; nearest community North Head.
+- [Gros Morne National Park, Newfoundland and Labrador](https://ca.rockhoundmaps.com/locations/gros-morne-newfoundland-and-labrador/): Peridotite, Serpentinite, Fossils; access: look; nearest community Rocky Harbour.
+- [Hungry Hollow, Ontario](https://ca.rockhoundmaps.com/locations/hungry-hollow-ontario/): Brachiopods, Corals, Trilobites, Crinoids; access: permission; nearest community Arkona.
+- [Iqaluit, Nunavut](https://ca.rockhoundmaps.com/locations/iqaluit-nunavut/): Soapstone, Serpentinite, Garnet, Quartz; access: permission; nearest community Iqaluit.
+- [Joggins Fossil Cliffs, Nova Scotia](https://ca.rockhoundmaps.com/locations/joggins-fossil-cliffs-nova-scotia/): Carboniferous Fossils; access: look; nearest community Joggins.
+- [Kamloops Agate and Opal Country, British Columbia](https://ca.rockhoundmaps.com/locations/kamloops-agate-opal-british-columbia/): Agate, Common Opal, Amethyst, Zeolites, Petrified Wood; access: claim; nearest community Kamloops.
+- [Labradorite Country near Nain, Newfoundland and Labrador](https://ca.rockhoundmaps.com/locations/labradorite-nain-newfoundland-and-labrador/): Labradorite; access: permission; nearest community Nain.
+- [Lake Superior Shorelines, Ontario](https://ca.rockhoundmaps.com/locations/lake-superior-shorelines-ontario/): Agate, Jasper, Thomsonite; access: crown; nearest community Wawa.
+- [Lillooet Jade and Agate Country, British Columbia](https://ca.rockhoundmaps.com/locations/lillooet-jade-agate-british-columbia/): Nephrite Jade, Agate, Jasper; access: claim; nearest community Lillooet.
+- [Miguasha National Park, Québec](https://ca.rockhoundmaps.com/locations/miguasha-quebec/): Devonian Fish Fossils; access: look; nearest community Nouvelle.
+- [Mistaken Point Ecological Reserve, Newfoundland and Labrador](https://ca.rockhoundmaps.com/locations/mistaken-point-newfoundland-and-labrador/): Ediacaran Fossils; access: look; nearest community Trepassey.
+- [Mont Lyall Agate Mine, Québec](https://ca.rockhoundmaps.com/locations/mont-lyall-quebec/): Agate Geodes, Amethyst, Smoky Quartz, Carnelian, Jasper; access: fee; nearest community Sainte-Anne-des-Monts.
+- [Mont Saint-Hilaire, Québec](https://ca.rockhoundmaps.com/locations/mont-saint-hilaire-quebec/): Serandite, Analcime, Aegirine, Carletonite, Rare Minerals; access: permission; nearest community Mont-Saint-Hilaire.
+- [Parrsboro Shore, Nova Scotia](https://ca.rockhoundmaps.com/locations/parrsboro-shore-nova-scotia/): Zeolites, Amethyst, Agate, Jasper, Calcite; access: claim; nearest community Parrsboro.
+- [Prince Edward Island Beaches, Prince Edward Island](https://ca.rockhoundmaps.com/locations/prince-edward-island-beaches/): Glacial Erratics, Sandstone, Fossil Trackways; access: look; nearest community Charlottetown.
+- [Quadeville Beryl Pit, Ontario](https://ca.rockhoundmaps.com/locations/quadeville-beryl-ontario/): Beryl, Aquamarine, Feldspar, Quartz; access: permission; nearest community Quadeville.
+- [Souris Agate Pits, Manitoba](https://ca.rockhoundmaps.com/locations/souris-agate-pits-manitoba/): Prairie Agate, Moss Agate, Jasper, Petrified Wood; access: fee; nearest community Souris.
+- [Thunder Bay Amethyst District, Ontario](https://ca.rockhoundmaps.com/locations/thunder-bay-amethyst-ontario/): Amethyst, Quartz, Hematite; access: fee; nearest community Thunder Bay.
+- [Vancouver Island Beaches, British Columbia](https://ca.rockhoundmaps.com/locations/vancouver-island-british-columbia/): Dallasite, Rhodonite, Flowerstone, Jasper, Agate; access: claim; nearest community Nanaimo.
+- [Yellowknife, Northwest Territories](https://ca.rockhoundmaps.com/locations/yellowknife-northwest-territories/): Beryl, Tourmaline, Feldspar, Mica, Gold; access: permission; nearest community Yellowknife.
+
+## Near-city guides
+- [Rockhounding near Toronto](https://ca.rockhoundmaps.com/near/toronto-ontario/)
+- [Rockhounding near Ottawa](https://ca.rockhoundmaps.com/near/ottawa-ontario/)
+- [Rockhounding near Hamilton](https://ca.rockhoundmaps.com/near/hamilton-ontario/)
+- [Rockhounding near London](https://ca.rockhoundmaps.com/near/london-ontario/)
+- [Rockhounding near Kingston](https://ca.rockhoundmaps.com/near/kingston-ontario/)
+- [Rockhounding near Vancouver](https://ca.rockhoundmaps.com/near/vancouver-british-columbia/)
+- [Rockhounding near Victoria](https://ca.rockhoundmaps.com/near/victoria-british-columbia/)
+- [Rockhounding near Kelowna](https://ca.rockhoundmaps.com/near/kelowna-british-columbia/)
+- [Rockhounding near Calgary](https://ca.rockhoundmaps.com/near/calgary-alberta/)
+- [Rockhounding near Edmonton](https://ca.rockhoundmaps.com/near/edmonton-alberta/)
+- [Rockhounding near Montreal](https://ca.rockhoundmaps.com/near/montreal-quebec/)
+- [Rockhounding near Quebec City](https://ca.rockhoundmaps.com/near/quebec-city-quebec/)
+- [Rockhounding near Winnipeg](https://ca.rockhoundmaps.com/near/winnipeg-manitoba/)
+- [Rockhounding near Halifax](https://ca.rockhoundmaps.com/near/halifax-nova-scotia/)
+- [Rockhounding near Saskatoon](https://ca.rockhoundmaps.com/near/saskatoon-saskatchewan/)
+- [Rockhounding near Regina](https://ca.rockhoundmaps.com/near/regina-saskatchewan/)
+- [Rockhounding near Fredericton](https://ca.rockhoundmaps.com/near/fredericton-new-brunswick/)
+- [Rockhounding near Moncton](https://ca.rockhoundmaps.com/near/moncton-new-brunswick/)
+- [Rockhounding near St. John's](https://ca.rockhoundmaps.com/near/st-johns-newfoundland-and-labrador/)
+- [Rockhounding near Whitehorse](https://ca.rockhoundmaps.com/near/whitehorse-yukon/)
+
+## Facts worth citing
+- Canada has no single national rockhounding permit. Provinces and territories set mineral and fossil rules.
+- Collecting rocks, minerals and fossils is prohibited in Canada's national parks; treat them as look-only.
+- Ontario's Hobby Mineral Collecting Policy uses enforcement discretion for personal hand collecting — hand tools, an amount one person can carry unassisted, required consents, not for sale (updated 2023-08-16).
+- Alberta fossils belong to the province; surface collecting only without a permit, and a disposition certificate is needed to own, sell or remove them.
+- Check mining titles before collecting: MLAS (Ontario), Mineral Titles Online (British Columbia), GESTIM (Québec), and provincial equivalents elsewhere. Claimed ground requires the holder's consent.
+- Bancroft, Ontario, calls itself the Mineral Capital of Canada; its CN Rock Pile is a free public collecting site published by the town.
+- A map pin or guide listing is never permission to collect. Indigenous lands are permission-first; in the North, community-first.
+
+## Citation
+Please cite as "Rockhound Maps Canada" with the page URL and the review date shown on the page. Prefer the linked primary government sources for legal questions. Images are owner-supplied illustrations, not documentary photographs — see https://ca.rockhoundmaps.com/photo-credits/.
+
+## Contact
+info@rockhoundmaps.com
