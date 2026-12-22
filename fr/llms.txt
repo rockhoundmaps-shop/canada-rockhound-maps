@@ -2,6 +2,8 @@
 
 > Guides par province, résumés des règles de cueillette, guides de lieux et carte interactive pour la prospection amateur (cueillette récréative de roches, de minéraux et de fossiles) au Canada. L'édition française couvre d'abord le Québec. Chaque guide étiquette l'accès — terres publiques (vérifier le statut), titres miniers — prudence, permission requise, site payant ou observation seulement — cite des sources officielles et affiche une date de vérification. Les repères sur la carte indiquent la communauté ou le parc le plus proche, jamais un site de collecte, et jamais une autorisation de cueillir.
 
+Sites frères du réseau Rockhound Maps : États-Unis — https://rockhoundmaps.com · Canada (ce site) — https://ca.rockhoundmaps.com · Boutique — https://shop.rockhoundmaps.com.
+
 Vérifié le 2026-12-19. L'accès et les règles changent. Confirmez toujours auprès du gestionnaire des terres, de l'exploitant ou du système officiel des titres (GESTIM au Québec). Distances en kilomètres.
 
 ## Pages en français
@@ -44,6 +46,8 @@ Vérifié le 2026-12-19. L'accès et les règles changent. Confirmez toujours au
 - [Pourquoi la falaise fossilifère de Miguasha est-elle en observation seulement ?](https://ca.rockhoundmaps.com/fr/fossiles/miguasha/) (version anglaise : https://ca.rockhoundmaps.com/fossils/miguasha-quebec/)
 - [Peut-on cueillir des fossiles sur l’île d’Anticosti, au Québec ?](https://ca.rockhoundmaps.com/fr/fossiles/anticosti/) (version anglaise : https://ca.rockhoundmaps.com/fossils/anticosti-quebec-fossils/)
 - [Salons de gemmes, minéraux et fossiles au Canada](https://ca.rockhoundmaps.com/fr/salons/) (version anglaise : https://ca.rockhoundmaps.com/shows/)
+- [Salon des pierres, minéraux et fossiles de Montréal](https://ca.rockhoundmaps.com/fr/salons/montreal-printemps/) (version anglaise : https://ca.rockhoundmaps.com/shows/montreal-spring-mineral-show/)
+- [Salon annuel des gemmes et minéraux de Montréal](https://ca.rockhoundmaps.com/fr/salons/montreal-automne/) (version anglaise : https://ca.rockhoundmaps.com/shows/montreal-gem-and-mineral-show/)
 - [Trouver un matériau au Canada](https://ca.rockhoundmaps.com/fr/trouver/) (version anglaise : https://ca.rockhoundmaps.com/find/)
 - [Trouver de l’agate au Canada, d’un océan à l’autre](https://ca.rockhoundmaps.com/fr/trouver/agate/) (version anglaise : https://ca.rockhoundmaps.com/find/agate/)
 - [Où trouver de l’agate au Québec](https://ca.rockhoundmaps.com/fr/trouver/agate/quebec/) (version anglaise : https://ca.rockhoundmaps.com/find/agate/quebec/)
@@ -68,6 +72,47 @@ Vérifié le 2026-12-19. L'accès et les règles changent. Confirmez toujours au
 - [Comment identifier une agate](https://ca.rockhoundmaps.com/fr/identifier/identifier-une-agate/) (version anglaise : https://ca.rockhoundmaps.com/identify/how-to-identify-agate/)
 - [La sécurité en prospection amateur au Canada](https://ca.rockhoundmaps.com/fr/securite/) (version anglaise : https://ca.rockhoundmaps.com/safety/)
 - [Composer une trousse de prospection amateur](https://ca.rockhoundmaps.com/fr/debutants/trousse-de-depart/) (version anglaise : https://ca.rockhoundmaps.com/beginners/rockhounding-kit/)
+- [Minéraux et sorties près de Gatineau](https://ca.rockhoundmaps.com/fr/pres-de/gatineau/) (version anglaise : https://ca.rockhoundmaps.com/near/gatineau-quebec/)
+- [Gaspé–Percé : minéraux et accès](https://ca.rockhoundmaps.com/fr/lieux/gaspe-perce/) (version anglaise : https://ca.rockhoundmaps.com/locations/gaspe-perce-quebec/)
+- [Rouyn-Noranda–Abitibi : minéraux et accès](https://ca.rockhoundmaps.com/fr/lieux/rouyn-noranda-abitibi/) (version anglaise : https://ca.rockhoundmaps.com/locations/rouyn-noranda-abitibi-quebec/)
+- [Collines montérégiennes : minéraux et accès](https://ca.rockhoundmaps.com/fr/lieux/monteregiennes/) (version anglaise : https://ca.rockhoundmaps.com/locations/monteregian-hills-quebec/)
+- [Beauce : minéraux et accès](https://ca.rockhoundmaps.com/fr/lieux/beauce/) (version anglaise : https://ca.rockhoundmaps.com/locations/beauce-quebec/)
+- [Collines de l'Outaouais : minéraux et accès](https://ca.rockhoundmaps.com/fr/lieux/outaouais/) (version anglaise : https://ca.rockhoundmaps.com/locations/outaouais-hills-quebec/)
+- [Rimouski–Bas-Saint-Laurent : minéraux et accès](https://ca.rockhoundmaps.com/fr/lieux/rimouski-bas-saint-laurent/) (version anglaise : https://ca.rockhoundmaps.com/locations/rimouski-bas-saint-laurent-quebec/)
+- [Saguenay–Lac Saint-Jean : minéraux et accès](https://ca.rockhoundmaps.com/fr/lieux/saguenay-lac-saint-jean/) (version anglaise : https://ca.rockhoundmaps.com/locations/saguenay-lac-saint-jean-quebec/)
+- [Îles-de-la-Madeleine : minéraux et accès](https://ca.rockhoundmaps.com/fr/lieux/iles-de-la-madeleine/) (version anglaise : https://ca.rockhoundmaps.com/locations/iles-de-la-madeleine-quebec/)
+- [Mingan–Havre-Saint-Pierre : minéraux et accès](https://ca.rockhoundmaps.com/fr/lieux/mingan-havre-saint-pierre/) (version anglaise : https://ca.rockhoundmaps.com/locations/mingan-havre-saint-pierre-quebec/)
+- [Kuujjuaq–Nunavik : minéraux et accès](https://ca.rockhoundmaps.com/fr/lieux/kuujjuaq-nunavik/) (version anglaise : https://ca.rockhoundmaps.com/locations/kuujjuaq-nunavik-quebec/)
+- [Schefferville–Fermont : minéraux et accès](https://ca.rockhoundmaps.com/fr/lieux/schefferville-fermont/) (version anglaise : https://ca.rockhoundmaps.com/locations/schefferville-fermont-quebec/)
+- [Club de minéralogie de Val-des-Sources, en Estrie](https://ca.rockhoundmaps.com/fr/clubs/club-de-mineralogie-de-val-des-sources/) (version anglaise : https://ca.rockhoundmaps.com/clubs/club-de-mineralogie-de-val-des-sources/)
+- [Club de minéralogie du Saguenay–Lac-Saint-Jean, à Chicoutimi](https://ca.rockhoundmaps.com/fr/clubs/club-de-mineralogie-du-saguenay-lac-saint-jean/) (version anglaise : https://ca.rockhoundmaps.com/clubs/club-de-mineralogie-du-saguenay-lac-saint-jean/)
+- [Club d'amateurs de minéraux et de fossiles de la Gaspésie](https://ca.rockhoundmaps.com/fr/clubs/club-damateurs-de-mineraux-et-de-fossiles-de-la-gaspesie/) (version anglaise : https://ca.rockhoundmaps.com/clubs/club-damateurs-de-mineraux-et-de-fossiles-de-la-gaspesie/)
+- [Club minéralogique de la vallée d'Ottawa (Ottawa–Gatineau)](https://ca.rockhoundmaps.com/fr/clubs/club-mineralogique-de-la-vallee-dottawa/) (version anglaise : https://ca.rockhoundmaps.com/clubs/ottawa-valley-mineral-club/)
+- [Val-d'Or : guide de prospection amateur](https://ca.rockhoundmaps.com/fr/lieux/val-dor/) (version anglaise : https://ca.rockhoundmaps.com/locations/val-dor-quebec/)
+- [Laurentides : guide de prospection amateur](https://ca.rockhoundmaps.com/fr/lieux/laurentides/) (version anglaise : https://ca.rockhoundmaps.com/locations/laurentides-quebec/)
+- [Mauricie : guide de prospection amateur](https://ca.rockhoundmaps.com/fr/lieux/mauricie/) (version anglaise : https://ca.rockhoundmaps.com/locations/mauricie-quebec/)
+- [Baie-Comeau–Côte-Nord : guide de prospection amateur](https://ca.rockhoundmaps.com/fr/lieux/baie-comeau-cote-nord/) (version anglaise : https://ca.rockhoundmaps.com/locations/baie-comeau-cote-nord-quebec/)
+- [Sept-Îles : guide de prospection amateur](https://ca.rockhoundmaps.com/fr/lieux/sept-iles/) (version anglaise : https://ca.rockhoundmaps.com/locations/sept-iles-quebec/)
+- [Chibougamau : guide de prospection amateur](https://ca.rockhoundmaps.com/fr/lieux/chibougamau/) (version anglaise : https://ca.rockhoundmaps.com/locations/chibougamau-quebec/)
+- [Magog–Estrie : guide de prospection amateur](https://ca.rockhoundmaps.com/fr/lieux/magog-estrie/) (version anglaise : https://ca.rockhoundmaps.com/locations/magog-estrie-quebec/)
+- [Blanc-Sablon–Basse-Côte-Nord : guide de prospection amateur](https://ca.rockhoundmaps.com/fr/lieux/blanc-sablon-basse-cote-nord/) (version anglaise : https://ca.rockhoundmaps.com/locations/blanc-sablon-basse-cote-nord-quebec/)
+- [Kamouraska : minéraux et accès](https://ca.rockhoundmaps.com/fr/lieux/kamouraska/) (version anglaise : https://ca.rockhoundmaps.com/locations/kamouraska-quebec/)
+- [Vallée de la Matapédia : minéraux et accès](https://ca.rockhoundmaps.com/fr/lieux/matapedia/) (version anglaise : https://ca.rockhoundmaps.com/locations/matapedia-quebec/)
+- [Prospection amateur près de Trois-Rivières : par où commencer](https://ca.rockhoundmaps.com/fr/pres-de/trois-rivieres/) (version anglaise : https://ca.rockhoundmaps.com/near/trois-rivieres-quebec/)
+- [Prospection amateur près de Saguenay : par où commencer](https://ca.rockhoundmaps.com/fr/pres-de/saguenay/) (version anglaise : https://ca.rockhoundmaps.com/near/saguenay-quebec/)
+- [Prospection amateur près de Rimouski : par où commencer](https://ca.rockhoundmaps.com/fr/pres-de/rimouski/) (version anglaise : https://ca.rockhoundmaps.com/near/rimouski-quebec/)
+- [Prospection amateur près de Rouyn-Noranda : par où commencer](https://ca.rockhoundmaps.com/fr/pres-de/rouyn-noranda/) (version anglaise : https://ca.rockhoundmaps.com/near/rouyn-noranda-quebec/)
+- [/fr/salons/quebec/](https://ca.rockhoundmaps.com/fr/salons/quebec/) (version anglaise : https://ca.rockhoundmaps.com/shows/quebec-city-mineral-and-fossil-show/)
+- [/fr/clubs/club-de-mineralogie-de-quebec/](https://ca.rockhoundmaps.com/fr/clubs/club-de-mineralogie-de-quebec/) (version anglaise : https://ca.rockhoundmaps.com/clubs/club-de-mineralogie-de-quebec/)
+- [/fr/musees/musee-mineralogique-malartic/](https://ca.rockhoundmaps.com/fr/musees/musee-mineralogique-malartic/) (version anglaise : https://ca.rockhoundmaps.com/museums/musee-mineralogique-malartic/)
+- [/fr/musees/musee-de-la-nature-et-des-sciences-sherbrooke/](https://ca.rockhoundmaps.com/fr/musees/musee-de-la-nature-et-des-sciences-sherbrooke/) (version anglaise : https://ca.rockhoundmaps.com/museums/musee-de-la-nature-et-des-sciences-sherbrooke/)
+- [/fr/visites-guidees/miguasha/](https://ca.rockhoundmaps.com/fr/visites-guidees/miguasha/) (version anglaise : https://ca.rockhoundmaps.com/tours/miguasha-guided-fossil-cliff-visit-quebec/)
+- [/fr/visites-guidees/anticosti-sepaq/](https://ca.rockhoundmaps.com/fr/visites-guidees/anticosti-sepaq/) (version anglaise : https://ca.rockhoundmaps.com/tours/anticosti-sepaq-guided-fossil-excursions-quebec/)
+- [/fr/regions/gaspesie/](https://ca.rockhoundmaps.com/fr/regions/gaspesie/) (version anglaise : https://ca.rockhoundmaps.com/regions/gaspesie/)
+- [/fr/regions/cantons-de-lest/](https://ca.rockhoundmaps.com/fr/regions/cantons-de-lest/) (version anglaise : https://ca.rockhoundmaps.com/regions/eastern-townships/)
+- [Guide de la visite guidée de la Mine Capelton et du tour du prospecteur](https://ca.rockhoundmaps.com/fr/sites-payants/capelton/) (version anglaise : https://ca.rockhoundmaps.com/fee-digs/capelton-mines/)
+- [/fr/visites-guidees/](https://ca.rockhoundmaps.com/fr/visites-guidees/) (version anglaise : https://ca.rockhoundmaps.com/tours/)
+- [/fr/regions/](https://ca.rockhoundmaps.com/fr/regions/) (version anglaise : https://ca.rockhoundmaps.com/regions/)
 - [Comment lire les étiquettes d’accès](https://ca.rockhoundmaps.com/fr/debutants/etiquettes-dacces/) (version anglaise : https://ca.rockhoundmaps.com/beginners/reading-access-labels/)
 
 ## Faits à citer
